@@ -1,6 +1,6 @@
 ---
 name: baker-marketing-review
-description: Use Baker's authenticated MCP connection to read a company's marketing context and prepare work for the person's review in Baker.
+description: Use when a person asks to review company marketing performance, research campaign context, or prepare Landings, Forms or marketing content for review in Baker.
 ---
 
 # Prepare marketing work in Baker

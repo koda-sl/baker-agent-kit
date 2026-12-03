@@ -1,6 +1,6 @@
 ---
 name: baker-events
-description: Connect a company's server or CRM to Baker's Events API, test event payloads without storing data, and implement safe retries for conversions and revenue.
+description: Use when connecting a server or CRM to Baker's Events API, testing conversion or revenue payloads, or implementing safe retries.
 ---
 
 # Send events to Baker
