@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.withbaker/docs",
+  "title": "Baker API documentation",
+  "description": "Search and read public Baker API documentation without an account.",
+  "version": "1.0.0",
+  "websiteUrl": "https://withbaker.com/docs",
+  "icons": [
+    {
+      "src": "https://withbaker.com/favicon.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://withbaker.com/docs/mcp"
+    }
+  ]
+}

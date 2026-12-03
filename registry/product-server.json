@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.withbaker/mcp",
+  "title": "Baker",
+  "description": "Read company context and prepare paid-media work for review in Baker.",
+  "version": "1.0.0",
+  "websiteUrl": "https://withbaker.com/mcp",
+  "icons": [
+    {
+      "src": "https://withbaker.com/favicon.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.withbaker.com/mcp"
+    }
+  ]
+}

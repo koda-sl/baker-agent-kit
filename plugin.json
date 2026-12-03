@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "baker",
+  "version": "1.0.0",
+  "description": "Use Baker's API documentation and prepare marketing work for review.",
+  "homepage": "https://withbaker.com/developers",
+  "author": { "name": "Baker", "url": "https://withbaker.com" }
+}
