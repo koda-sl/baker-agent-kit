@@ -1,8 +1,42 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "baker",
-  "version": "1.0.0",
-  "description": "Use Baker's API documentation and prepare marketing work for review.",
-  "homepage": "https://withbaker.com/developers",
-  "author": { "name": "Baker", "url": "https://withbaker.com" }
+  "version": "1.1.0",
+  "description": "Review ad performance and prepare ads, tracking, leads, landing pages and Forms in Baker. Nothing goes live until you publish.",
+  "homepage": "https://withbaker.com/mcp",
+  "repository": "https://github.com/koda-sl/baker-agent-kit",
+  "license": "MIT",
+  "author": { "name": "Baker", "email": "support@withbaker.com", "url": "https://withbaker.com" },
+  "keywords": ["marketing", "ads", "google-ads", "meta-ads", "linkedin-ads", "landing-pages", "forms", "tracking", "leads"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Baker",
+        "shortDescription": "Run your ads and landings",
+        "longDescription": "Baker runs a company's performance marketing: ads on Meta, Google Ads, LinkedIn, X and ChatGPT Ads, the tracking on its landing pages, its Forms and where their leads go. With Baker connected you can ask how the ads and landing pages are doing, and prepare changes (pausing or scaling campaigns, budgets, tracking tags, conversions, lead routing, new landing pages and Forms) that wait as drafts until the person publishes them in a review. For marketers and agencies who already use Baker. Requires a Baker account; company roles apply, so a viewer can read but not prepare. Signing in to an ad platform or saving a key always happens on a Baker page, never in the conversation.",
+        "developerName": "Baker",
+        "category": "Productivity",
+        "capabilities": [
+          "Report ad performance across Meta, Google Ads, LinkedIn, X and ChatGPT Ads",
+          "Prepare campaign, budget and ad changes for review",
+          "Add or check tracking tags on landing pages",
+          "Count conversions and route Form leads to a sheet, CRM or webhook",
+          "Build landing pages and Forms in the background"
+        ],
+        "websiteURL": "https://withbaker.com/mcp",
+        "supportURL": "https://withbaker.com/help",
+        "privacyPolicyURL": "https://withbaker.com/privacy",
+        "termsOfServiceURL": "https://withbaker.com/terms",
+        "defaultPrompt": [
+          "How did my ads do last week compared with the week before?",
+          "Which campaigns are spending without leads?",
+          "Check that the Meta pixel is on my landing pages."
+        ],
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo-dark.png",
+        "composerIcon": "./assets/logo.png",
+        "composerIconDark": "./assets/logo-dark.png"
+      }
+    }
+  }
 }

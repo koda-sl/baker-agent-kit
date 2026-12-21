@@ -1,6 +1,16 @@
 ---
 name: baker-events
 description: Use when connecting a server or CRM to Baker's Events API, testing conversion or revenue payloads, or implementing safe retries.
+version: 1.1.0
+license: MIT
+metadata:
+  author: Baker
+  homepage: https://withbaker.com/developers
+  hermes:
+    tags: [baker, marketing, events]
+    category: development
+  openclaw:
+    homepage: https://withbaker.com/developers
 ---
 
 # Send events to Baker

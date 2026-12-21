@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "baker": { "serverUrl": "https://mcp.withbaker.com/mcp" },
+    "baker-docs": { "serverUrl": "https://withbaker.com/docs/mcp" }
+  }
+}

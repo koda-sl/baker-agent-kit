@@ -1,0 +1,13 @@
+{
+  "name": "baker",
+  "owner": { "name": "Baker", "email": "support@withbaker.com" },
+  "metadata": { "description": "Baker's plugin: your ads, landing pages, Forms and leads, prepared for your review." },
+  "plugins": [
+    {
+      "name": "baker",
+      "source": "./",
+      "description": "Review ad performance and prepare ads, tracking, leads, landing pages and Forms in Baker. Nothing goes live until you publish.",
+      "category": "marketing"
+    }
+  ]
+}

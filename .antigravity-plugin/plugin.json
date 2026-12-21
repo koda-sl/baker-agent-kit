@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "baker",
+  "displayName": "Baker",
+  "version": "1.1.0",
+  "description": "Review ad performance and prepare ads, tracking, leads, landing pages and Forms in Baker. Nothing goes live until you publish.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "How did my ads do last week compared with the week before?",
+    "Which campaigns are spending without leads?",
+    "Check that the Meta pixel is on my landing pages."
+  ],
+  "author": { "name": "Baker", "url": "https://withbaker.com" },
+  "homepage": "https://withbaker.com/mcp",
+  "repository": "https://github.com/koda-sl/baker-agent-kit",
+  "license": "MIT",
+  "keywords": ["marketing", "ads", "landing-pages", "forms", "tracking", "leads"]
+}

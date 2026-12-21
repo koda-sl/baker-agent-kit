@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "baker": { "type": "http", "url": "https://mcp.withbaker.com/mcp" },
+    "baker-docs": { "type": "http", "url": "https://withbaker.com/docs/mcp" }
+  }
+}

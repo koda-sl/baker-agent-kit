@@ -1,0 +1,10 @@
+{
+  "name": "baker",
+  "version": "1.1.0",
+  "description": "Review ad performance and prepare ads, tracking, leads, landing pages and Forms in Baker. Nothing goes live until you publish.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "baker": { "httpUrl": "https://mcp.withbaker.com/mcp" },
+    "baker-docs": { "httpUrl": "https://withbaker.com/docs/mcp" }
+  }
+}
