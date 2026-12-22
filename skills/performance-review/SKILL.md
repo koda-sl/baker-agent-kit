@@ -34,5 +34,5 @@ How the person's ads and landing pages are doing, a weekly review, or what chang
 - Recommend; prepare a change only when the person asks for it.
 
 ## Every week, on its own
-- When the person wants the review to run by itself ("every Monday review Google Ads and send it to my Grok routine"), prepare a routine with create_routine: its prompt says what to read and what to report, and sendTo names where the results go, exactly as list_destinations lists them. It runs once the person publishes it.
+- When the person wants the review to run by itself ("every Monday review Google Ads and send it to my Grok routine"), prepare a routine with create_routine: its prompt says what to read and what to report, and sendTo names where the results go (Slack channels and destinations), exactly as list_destinations lists them. It runs once the person publishes it.
 - A destination (a Grok routine, Zapier, Make, n8n, Manus, a webhook, an email address) is added by the person in Baker, under Routines: never ask for its address or key here. With none listed, tell them where to add it.
