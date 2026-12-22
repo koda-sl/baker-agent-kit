@@ -18,7 +18,7 @@ metadata:
 
 # Working with Baker from this app
 
-Baker runs the person's marketing: their ads on Meta, Google Ads, LinkedIn, X and ChatGPT Ads, the tracking on their landing pages, and their Tasks. You work in it as the person who connected this app, with their rights.
+Baker runs the person's marketing: their ads on Meta, Google Ads, LinkedIn, X, ChatGPT Ads and Apple Ads, the tracking on their landing pages, and their Tasks. You work in it as the person who connected this app, with their rights.
 
 ## 1. Choose the company
 - Call baker_context without company: it lists the companies the person can open. Ask which one when it isn't clear, then call baker_context with its id.

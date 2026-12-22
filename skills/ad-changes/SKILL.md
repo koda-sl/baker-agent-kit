@@ -1,6 +1,6 @@
 ---
 name: ad-changes
-description: "Use when the person wants to pause, resume, scale or edit Meta, Google Ads, LinkedIn, X or ChatGPT Ads campaigns, ad sets, ads or budgets."
+description: "Use when the person wants to pause, resume, scale or edit Meta, Google Ads, LinkedIn, X, ChatGPT Ads or Apple Ads campaigns, ad sets, ads or budgets."
 version: 1.1.0
 license: MIT
 compatibility: "Needs Baker's MCP server (https://mcp.withbaker.com/mcp) connected and signed in."
@@ -18,15 +18,15 @@ metadata:
 
 # Changing ads
 
-For Meta, Google Ads, LinkedIn, X and ChatGPT Ads: pausing, resuming, budgets, and edits to campaigns, ad sets and ads. Read working-with-baker first.
+For Meta, Google Ads, LinkedIn, X, ChatGPT Ads and Apple Ads: pausing, resuming, budgets, and edits to campaigns, ad sets and ads. Read working-with-baker first.
 
 ## Look first
 - How it is doing: ads.performance.overview (totals, by platform) and ads.performance.entities (by campaign, ad set or ad) for the days the person cares about. Quote the dates.
 - What is there now, with the ids a change needs: ads.meta.campaigns, ads.meta.adsets, ads.meta.ads; ads.google.campaigns.list and ads.google.budgets.list; the same per platform (api_docs lists them).
 
 ## Change
-- Pause and resume: prepare_ad_status_change, on any of the five platforms. Budgets: prepare_budget_change (Meta, Google Ads). Anything else through execute:
-- Pause and resume from code: the platform's pause and resume functions (ads.meta.campaigns.pause, ads.google.campaigns.pause, …).
+- Pause and resume: prepare_ad_status_change, on any of the six platforms. Budgets: prepare_budget_change (Meta, Google Ads). Anything else through execute:
+- Pause and resume from code: the platform's pause and resume functions (ads.meta.campaigns.pause, ads.google.campaigns.pause, …); on Apple Ads, the item's update with its status (PAUSED or ENABLED).
 - Budgets: ads.google.budgets.update, or the campaign's or ad set's update on Meta. The signature in api_docs says the field and its unit (Google counts in micros: 1 EUR = 1,000,000).
 - Where a change asks why, give the person's reason in a sentence.
 
