@@ -44,11 +44,12 @@ Read permission allows company context; prepare permission allows authorized wor
 | `tracking-tags` | Add, check or change pixels and analytics tags on landing pages |
 | `connections` | Connect ad platforms and tools, or save a tool's key, on a Baker page |
 | `events-and-leads` | Count conversions, send them to ad platforms, route Form leads |
+| `routines-and-signals` | Choose a routine trigger, set up a webhook or receive MCP notifications |
 | `performance-review` | Review how ads and landing pages are doing |
 | `baker-marketing-review` | Overview of preparing marketing work for review |
 | `baker-events` | Send server or CRM conversion events to Baker's Events API |
 
-The first six are the same guides Baker's connection serves; they are kept in step with it.
+The first seven guides are also available through `baker_guide` on the default MCP connection.
 
 ## Plugin files
 

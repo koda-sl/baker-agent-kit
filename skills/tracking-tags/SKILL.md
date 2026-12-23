@@ -26,10 +26,10 @@ The pixels and scripts Baker adds to the person's landing pages: Meta pixel, Goo
 
 ## Prepare
 - tags.create({ type, config }) adds one: a Meta pixel is type "meta" with config { pixelId }. The id comes from the person or the platform (Meta's Events Manager); never guess one.
-- tags.update({ ref, config }) changes only the fields given; tags.delete({ ref }) removes one. tags.draft lists what this conversation prepared, tags.unstage takes one back.
+- tags.update({ ref, config }) changes only the fields given; tags.delete({ ref }) removes one. tags.draft.list shows what this conversation prepared, tags.unstage takes one back.
 - If a tag comes back with a warning that the pages already load another of its platform, ask the person which to keep before going on; tags.unstage takes the new one back.
 - A secret field (any access token or API secret: Meta's or TikTok's accessToken for server-side events, Google Analytics' apiSecret) takes only a key the person saved in Baker, written in lowercase as {{credential:meta_capi}}: baker.credentials.list has the names. Never ask for a key in this conversation, never offer to take one ("send me the token") and never pass one: if it isn't saved, make a setup link that asks for it (credentials: [{ label, hosts, name }]), give the person its url, and use its placeholder once they have pasted it.
-- A Google Ads, LinkedIn or X tag that sends conversions through the person's connection takes the connection's id as oauthProviderId (and Google Ads' account as customerAccountId): read it from baker.mcp.connected. Not connected yet: a setup link with connect: ["google-ads"] (or "linkedin", "x-ads").
+- A Google Ads, LinkedIn or X tag that sends conversions through the person's connection takes the connection's id as oauthProviderId (and Google Ads' account as customerAccountId): read it from baker.mcp.connected.list. Not connected yet: a setup link with connect: ["google-ads"] (or "linkedin", "x-ads").
 
 ## After publishing
 Publishing adds the tag to the landing pages, which takes a few minutes. A pixel reports visits, not conversions: a Meta Lead from a Baker Form fires from the Form's submit step. Ask for it in the Form's build brief (the build tool: "on submit, send a Lead to the Meta pixel <its ref>"), with the tag's ref from tags.list.

@@ -21,8 +21,8 @@ metadata:
 How the person's ads and landing pages are doing, a weekly review, or what changed. Read working-with-baker first.
 
 ## Read
-- Ads: ads.performance.overview for totals and by platform, ads.performance.trend day by day, ads.performance.entities by campaign, ad set or ad, ads.performance.anomalies for days that broke, ads.performance.pacing for spend against budget, ads.performance.changes for what changed in the accounts.
-- Landing pages and Forms: analytics.overview, analytics.landings and analytics.submissions.
+- For synced ads, use ads.performance.overview.get for totals, ads.performance.trend for daily results and ads.performance.entities.list for individual campaigns, ad sets or ads. Check ads.performance.anomalies.list, ads.performance.pacing and ads.performance.changes.list for unusual days, spend against budget and account edits. For Apple Ads use ads.apple.report.
+- For landing pages and Forms, use analytics.overview, analytics.landings and analytics.submissions.list.
 
 ## Compare
 - Compare a period with the one just before it, of the same length, and say both date ranges.

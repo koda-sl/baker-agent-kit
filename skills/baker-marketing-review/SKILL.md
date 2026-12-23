@@ -23,6 +23,6 @@ Connect the person's MCP client to https://mcp.withbaker.com/mcp. Let the client
 4. Prepare authorized work through the available tools. Explain what was prepared and link the person to the review URL Baker returns.
 5. If the person allowed this app to publish, baker_context says so: call publish for the review, show the person every change it lists, and publish only after they say yes in this conversation. Otherwise the person reviews and publishes in Baker. Do not claim a draft is live, publish without that yes, or bypass a refusal with another company's credentials.
 
-Baker's own guides for this work (working-with-baker, ad-changes, tracking-tags, connections, events-and-leads, performance-review) ship as skills beside this one and are served by the same server through the baker_guide tool. Read working-with-baker before preparing anything.
+Baker's own guides for this work (working-with-baker, ad-changes, tracking-tags, connections, events-and-leads, routines-and-signals, performance-review) ship as skills beside this one and are served by the same server through the baker_guide tool. Read working-with-baker before preparing anything.
 
 Use the separate public documentation server at https://withbaker.com/docs/mcp for API integration questions; it has no access to company data.

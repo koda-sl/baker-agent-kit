@@ -18,21 +18,22 @@ metadata:
 
 # Changing ads
 
-For Meta, Google Ads, LinkedIn, X, ChatGPT Ads and Apple Ads: pausing, resuming, budgets, and edits to campaigns, ad sets and ads. Read working-with-baker first.
+Use this guide to pause or resume ads, change a daily budget or inspect a draft. Read working-with-baker first.
 
-## Look first
-- How it is doing: ads.performance.overview (totals, by platform) and ads.performance.entities (by campaign, ad set or ad) for the days the person cares about. Quote the dates.
-- What is there now, with the ids a change needs: ads.meta.campaigns, ads.meta.adsets, ads.meta.ads; ads.google.campaigns.list and ads.google.budgets.list; the same per platform (api_docs lists them).
+## Identify the account and target
+- Read list_campaigns for Meta, Google Ads, LinkedIn, X, ChatGPT Ads and Apple Ads. Use the same level, entityId and adAccountId for the edit. On LinkedIn, campaign means a campaign group and ad_set means a campaign. On X, ad_set means a line item.
+- For what Apple Ads holds right now, use baker.ads.apple.campaigns.list or baker.ads.apple.adGroups.list. Use baker.ads.apple.report with level searchterms for the searches people typed in the App Store, which list_campaigns does not have.
+- Check the current values before preparing a change. Omit accountId for Apple Ads and ChatGPT Ads. Both use the connected account.
 
-## Change
-- Pause and resume: prepare_ad_status_change, on any of the six platforms. Budgets: prepare_budget_change (Meta, Google Ads). Anything else through execute:
-- Pause and resume from code: the platform's pause and resume functions (ads.meta.campaigns.pause, ads.google.campaigns.pause, …); on Apple Ads, the item's update with its status (PAUSED or ENABLED).
-- Budgets: ads.google.budgets.update, or the campaign's or ad set's update on Meta. The signature in api_docs says the field and its unit (Google counts in micros: 1 EUR = 1,000,000).
-- Where a change asks why, give the person's reason in a sentence.
+## Prepare a change
+- Use prepare_ad_status_change for a pause or resume. To stop delivery on X, pause a campaign or line item. A single X ad cannot be paused.
+- Use prepare_budget_change for a daily limit. Give dailyBudget in the account's currency, for example 80.50. Use level campaign for Google Ads, ChatGPT Ads and Apple Ads. LinkedIn requires ad_set. Meta and X support both levels. Check which level owns the budget. A shared Google Ads budget affects every campaign that uses it.
+- Pass the person's reason as why. Read api_docs for other edits. Check units before using execute. For example, baker.ads.google.budgets.update takes amountMicros, so €80.50 is 80500000.
 
-## Check what is prepared
-- ads.meta.draft.list and ads.google.draft.list show what this conversation prepared there; their draft.remove takes one back.
-- The publish review lists the same changes in plain words.
+## Check the draft
+- Each platform has the same draft operations. For example, use baker.ads.linkedin.draft.list and baker.ads.linkedin.draft.get to inspect the proposed values. Use baker.ads.linkedin.draft.amend to revise them or baker.ads.linkedin.draft.why to update the explanation.
+- Use baker.ads.linkedin.draft.remove for one reference. Reserve baker.ads.linkedin.draft.clear for the whole LinkedIn draft in this conversation.
+- Show the person the proposed values and the review link. Point out large increases and any other changes the same Publish would apply.
 
 ## Don't
 - Don't invent numbers or benchmarks: say what Baker's reads returned, for which days.

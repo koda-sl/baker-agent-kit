@@ -21,17 +21,17 @@ metadata:
 What the company counts as a conversion, which platforms hear about it from Baker's servers, and where the leads of its lead forms go. Read working-with-baker first.
 
 ## Look first
-- analytics.events shows the events the pages and Forms raise; analytics.plan without arguments shows the agreed plan (journeys, which events count as conversions); analytics.sends shows where each event is sent and how it did.
+- Read analytics.events.list for page and Form events, analytics.plan.get for the agreed journeys and conversions, and analytics.sends.list for destinations and outcomes.
 - leadRoutes.list shows where each lead form's leads go today.
 
 ## Conversions and sends
-- analytics.plan with plan prepares the whole plan; wireConversions counts every conversion it lists. Build it from what analytics.events shows, never from events the company doesn't raise.
-- analytics.sends with set sends an event to a platform from Baker's servers (a lead to Meta, a sale to Google Ads). It names a tag of that platform whose server key is saved: no tag, or no key, is a tracking tag to add or a setup link for the key (the tracking-tags and connections guides).
+- Use analytics.plan.set with plan to prepare the whole plan. With wireConversions, check which events will start or stop counting. Use only events returned by analytics.events.list.
+- Use analytics.sends.set to prepare server-side delivery, such as a lead to Meta or a sale to Google Ads. Choose a tag with a saved server key. See tracking-tags and connections if the person still needs to set it up.
 - Never send the same event to a platform twice: if the pages' tag or their Tag Manager already reports it, say so instead.
 - analytics.unstage takes back a send or a counted conversion this conversation prepared.
 
 ## Leads
-- leadRoutes.fields shows what a lead form asks; leadRoutes.preview shows what a destination would receive, contact details masked, and sends nothing. Preview before you prepare.
+- Use leadRoutes.fields.list to see what the lead form asks. Use leadRoutes.preview to see what the destination would receive, with contact details masked. Preview before you prepare.
 - leadRoutes.set sends every new lead of one form to one destination (a sheet, HubSpot, a CRM, a webhook) from when the person publishes; leadRoutes.map changes what an existing route sends; leadRoutes.remove stops one. A destination not connected yet is a setup link first.
 
 ## Publish
